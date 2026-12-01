@@ -1,6 +1,6 @@
 # Crime Data Analysis
 
-Cleaning and analysis of California crime data from 2020 to present. The project focuses on data quality, exploratory analysis, and a first-pass look at forecasting crime levels.
+Cleaning and analysis of Los Angeles crime data from 2020 to present. The project focuses on data quality, exploratory analysis, and a first-pass look at forecasting crime levels.
 
 ## Project Structure
 - `crimeDataAnalysis.ipynb` – main notebook (data cleaning, EDA, basic modeling)
@@ -10,9 +10,9 @@ Cleaning and analysis of California crime data from 2020 to present. The project
 - `LICENSE` – MIT license
 
 ## Highlights
-- ~980k rows, 28 columns (dates, times, victim, location fields)【9†files_uploaded_in_conversation】
-- Descriptive EDA: year/month trends, top crime types (vehicle theft is highest), hotspots (Wilshire, Central), weekday/weekend differences【9†files_uploaded_in_conversation】
-- Baseline forecasting attempt; future work suggests Poisson GLM or Prophet with logistic growth to avoid negative counts【9†files_uploaded_in_conversation】
+- ~980k rows, 28 columns (dates, times, victim, location fields)
+- Descriptive EDA: year/month trends, top crime types (vehicle theft is highest), hotspots (Wilshire, Central), weekday/weekend differences
+- Baseline forecasting attempt; future work suggests Poisson GLM or Prophet with logistic growth to avoid negative counts
 
 ## Setup
 ```bash
